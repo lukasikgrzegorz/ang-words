@@ -153,7 +153,7 @@
 
   .grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     padding: 20px 24px 30px;
     max-width: 860px;
@@ -223,6 +223,7 @@
     flex-wrap: nowrap;
     align-items: center;
     gap: 4px;
+    max-width: 100%;
   }
 
   .letter-box {
@@ -239,7 +240,7 @@
     outline: none;
     transition: border-color .15s, box-shadow .15s;
     caret-color: var(--primary);
-    flex-shrink: 0;
+    min-width: 0;
   }
   .letter-box:focus {
     border-color: var(--secondary);
@@ -383,7 +384,7 @@
   }
   .btn-play-again:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(102,187,106,0.5); }
 
-  @media (max-width: 480px) {
+  @media (max-width: 640px) {
     .grid { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
     .card img { width: 140px; height: 140px; }
     .letter-box { width: 27px; height: 32px; font-size: 1rem; }
@@ -436,7 +437,7 @@
 <script>
 const WORDS = [
   { word: 'teacher', img: 'teacher', alt: 'Osoba wskazuje tablicę i trzyma otwartą książkę.' },
-  { word: 'doctor', img: 'doctor', alt: 'Osoba w białym fartuchu bada pacjenta stetoskopem.' },
+  { word: 'doctor', img: 'doctor', alt: 'Osoba w białym fartuchu pokazuje stetoskop w gabinecie.' },
   { word: 'nurse', img: 'nurse', alt: 'Osoba w stroju medycznym mierzy pacjentowi ciśnienie.' },
   { word: 'pop star', img: 'pop-star', alt: 'Osoba śpiewa do mikrofonu na scenie w świetle reflektorów.' },
   { word: 'astronaut', img: 'astronaut', alt: 'Osoba w skafandrze i hełmie na tle kosmosu.' },
