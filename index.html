@@ -107,6 +107,7 @@
   .topic-card:nth-child(2) { animation-delay: .15s; border-color: #bbdefb; }
   .topic-card:nth-child(3) { animation-delay: .25s; border-color: #c8e6c9; }
   .topic-card:nth-child(4) { animation-delay: .35s; border-color: #e1bee7; }
+  .topic-card.jobs { animation-delay: .45s; border-color: #b2dfdb; }
 
   .topic-card::before {
     content: '';
@@ -119,6 +120,7 @@
   .topic-card:nth-child(2)::before { background: linear-gradient(90deg, #1e88e5, #ab47bc); }
   .topic-card:nth-child(3)::before { background: linear-gradient(90deg, #2e7d32, #26a69a); }
   .topic-card:nth-child(4)::before { background: linear-gradient(90deg, #ab47bc, #ec407a); }
+  .topic-card.jobs::before { background: linear-gradient(90deg, #00796b, #42a5f5); }
 
   @keyframes cardIn {
     from { opacity: 0; transform: translateY(24px) scale(0.97); }
@@ -162,6 +164,8 @@
   .topic-card:nth-child(2) .topic-count { background: #e3f2fd; color: #1565c0; }
   .topic-card:nth-child(3) .topic-count { background: #e8f5e9; color: #2e7d32; }
   .topic-card:nth-child(4) .topic-count { background: #f3e5f5; color: #7b1fa2; }
+  .topic-card.jobs .topic-count { background: #e0f2f1; color: #00695c; }
+  .topic-card.jobs .topic-btn { background: linear-gradient(135deg, #00796b, #1565c0); }
 
   .topic-btn {
     font-family: 'Baloo 2', cursive;
@@ -239,6 +243,14 @@
       <div class="topic-desc">Zabawki i gry dla dzieci</div>
       <div class="topic-count">8 słówek</div>
       <button class="topic-btn">Ćwicz teraz!</button>
+    </a>
+
+    <a href="jobs.html" class="topic-card jobs">
+      <div class="topic-emoji">🧑‍🚀</div>
+      <div class="topic-title">Jobs</div>
+      <div class="topic-desc">Zawody</div>
+      <div class="topic-count">10 słówek</div>
+      <span class="topic-btn">Ćwicz teraz!</span>
     </a>
   </div>
 </div>
