@@ -387,6 +387,13 @@
   }
   .btn-play-again:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(67,160,71,0.5); }
 
+  @media (min-width: 1024px) {
+    .grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      max-width: 1200px;
+    }
+  }
+
   @media (max-width: 480px) {
     .grid { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
     .card-emoji { font-size: 3.5rem; }
