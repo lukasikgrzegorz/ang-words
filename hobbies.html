@@ -200,11 +200,11 @@
     40%,80% { transform: translateX(6px); }
   }
 
-  .activity-name {
-    font-family: 'Nunito', sans-serif;
-    font-size: clamp(1.35rem, 5vw, 2rem);
-    font-weight: 900;
-    text-align: center;
+  .activity-image {
+    width: min(100%, 220px);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 16px;
   }
 
   .letter-row {
@@ -393,7 +393,7 @@
   <header>
     <div class="stars">⭐🎾🎹⭐</div>
     <h1>Activities and Hobbies</h1>
-    <div class="subtitle">Przetłumacz nazwy aktywności i hobby na angielski!</div>
+    <div class="subtitle">Wpisz po angielsku zwrot pasujący do obrazka!</div>
     <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;font-family:'Baloo 2',cursive;font-weight:700;font-size:1rem;color:white;text-decoration:none;background:rgba(255,255,255,0.25);border-radius:50px;padding:6px 18px;margin-top:12px;transition:background .2s;">← Powrót do menu</a>
   </header>
 
@@ -433,18 +433,18 @@
 
 <script>
 const WORDS = [
-  { word: 'play the piano', polish: 'grać na pianinie' },
-  { word: 'do karate', polish: 'trenować karate' },
-  { word: 'skateboard', polish: 'jeździć na deskorolce' },
-  { word: 'play video games', polish: 'grać w gry wideo' },
-  { word: 'play tennis', polish: 'grać w tenisa' },
-  { word: 'listen to music', polish: 'słuchać muzyki' },
-  { word: 'watch TV', polish: 'oglądać telewizję' },
-  { word: 'roller skate', polish: 'jeździć na wrotkach' },
-  { word: 'read books', polish: 'czytać książki' },
-  { word: 'play guitar', polish: 'grać na gitarze' },
-  { word: 'go to sleep', polish: 'zasnąć' },
-  { word: 'go to bed', polish: 'położyć się do łóżka' },
+  { word: 'play the piano', image: 'piano', alt: 'grać na pianinie' },
+  { word: 'do karate', image: 'karate', alt: 'trenować karate' },
+  { word: 'skateboard', image: 'skateboard', alt: 'jeździć na deskorolce' },
+  { word: 'play video games', image: 'video-games', alt: 'grać w gry wideo' },
+  { word: 'play tennis', image: 'tennis', alt: 'grać w tenisa' },
+  { word: 'listen to music', image: 'music', alt: 'słuchać muzyki' },
+  { word: 'watch TV', image: 'tv', alt: 'oglądać telewizję' },
+  { word: 'roller skate', image: 'roller-skate', alt: 'jeździć na wrotkach' },
+  { word: 'read a book', image: 'books', alt: 'czytać książkę' },
+  { word: 'play guitar', image: 'guitar', alt: 'grać na gitarze' },
+  { word: 'go to bed', image: 'bed', alt: 'położyć się do łóżka' },
+  { word: 'go to sleep', image: 'sleep', alt: 'Dziecko śpi pod kołdrą.' },
 ];
 
 let mode = 'easy';
@@ -610,7 +610,7 @@ function renderGame() {
     card.style.animationDelay = (displayIdx * 0.06) + 's';
 
     card.innerHTML = `
-      <h2 class="activity-name">${item.polish}</h2>
+      <img class="activity-image" src="assets/hobbies/${item.image}.jpg" alt="${item.alt}">
       <div class="letter-row"></div>
       <div class="card-status"></div>
       <div class="hint"></div>
